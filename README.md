@@ -19,13 +19,13 @@ I build software: mobile and web apps, games, and automation tools. I live in Tu
 ### Apps
 
 - **[Mofu](https://morphismcore.net/en/projects/mofu)**: a virtual pet for Wear OS watches and phones. It grows with its owner's walking, sleep and play.
-- **[Lexora](https://morphismcore.net/en/projects/lexora)**: Case-law search, citation checks and legal deadlines for lawyers.
+- **[Lexora](https://morphismcore.net/en/projects/lexora)**: case-law search, citation checks and legal deadlines for lawyers.
 - **[Clinometria](https://morphismcore.net/en/projects/clinometria)**: a CRM for dental clinics that treat patients from abroad.
-- **[Floryn](https://morphismcore.net/en/projects/floryn)**: Sticker album tracker: missing ones, duplicates and swaps nearby.
+- **[Floryn](https://morphismcore.net/en/projects/floryn)**: a sticker album tracker: missing ones, duplicates and swaps nearby.
 
 ### Games
 
-- **[Gollonzo](https://morphismcore.net/en/projects/offscript)**: Football games for a group of friends, tied to the real football week.
+- **[Gollonzo](https://morphismcore.net/en/projects/offscript)**: football games for a group of friends, tied to the real football week.
 - **[Beklenen](https://morphismcore.net/en/projects/beklenen)**: a phone adventure game: roam the world, fight creatures in real time, upgrade your gear.
 
 ### Automation
